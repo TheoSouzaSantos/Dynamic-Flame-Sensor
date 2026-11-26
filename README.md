@@ -114,10 +114,6 @@ O arquivo `DFS-backend/requisicoes.http` tem exemplos de todas as rotas para a e
    - Cadastre no Firebase (Configurações do projeto → app Android) o SHA-1 e o SHA-256 da keystore do EAS. Eles aparecem em `eas credentials`. Depois, baixe o `google-services.json` de novo. Sem isso, o login com Google falha.
    - Envie ao EAS a chave FCM V1 (`eas credentials` → Android → Push Notifications). Sem ela, as notificações não chegam.
 
-## Simulador de placa
-
-Na pasta `DFS-simulador/` (local, não versionada) há um script Node que imita a placa: pareia com um código do app e envia leituras de chama ou gás pelo teclado. Ele serve para testar o app sem o hardware.
-
 ## Equipe
 
 - Douglas Moreira de Campos Junior
